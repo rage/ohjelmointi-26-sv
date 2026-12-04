@@ -43,7 +43,7 @@ Fre 6.11.2026  |   9   | [Inspelning 2](https://youtu.be/PhMOP2G5MjY)|[Slides 9]
 **OBS!** Fre 13.11.2026 kl. 10.15-11.45 |   10  | [Inspelning 3](https://youtu.be/klfXuoXwoMw)|[Slides 10](https://docs.google.com/presentation/d/13Zn_T-uKv7bGaCDwadqgs4YvQKGH5wj8g2BaSTnQZDY/present)
 Fre 20.11.2026 |   11  | [Inspelning 4](https://youtu.be/E-VZxC-NkE4)|[Slides 11](https://docs.google.com/presentation/d/1yy8qBv4HkMtMD_ozu8To9NoZAG-lEn9ciscxzGBl_iE/present)
 Fre 27.11.2026 |   12  | [Inspelning 5](https://youtu.be/pZ6XCqszFm8)|[Slides 12](https://docs.google.com/presentation/d/1qibAzQbK3FrTkVx7w4m3C1Q25svfjR8hQFHBWesH0Cc/present)
-Fre 4.12.2026  |   13  | [Inspelning 6](https://youtu.be/8WohpV_pNi8)|TBA
+Fre 4.12.2026  |   13  | [Inspelning 6](https://youtu.be/8WohpV_pNi8)|[Slides 13](https://docs.google.com/presentation/d/1VeP_sxVdWSO4nHYdJw6F-2pLNt0lyJ0NvhpIJUz05U8/present)
 Fre 11.12.2026 |   14  | Ingen genomgång, projektarbete|----- 
 
 **OBS!** Det kan bli ändringar i kursöversikten.
